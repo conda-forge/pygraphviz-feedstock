@@ -12,6 +12,8 @@ source:
   sha256: 510164db9abc5b7ffd79007ed94638958c0190c8206853b07dda05fa1050b829
   patches:
     - patches/lib-paths.patch
+    # https://github.com/pygraphviz/pygraphviz/commit/0bd1d8a16143953dc5add8e02f572f02091e9e30
+    - patches/test.patch
 
 build:
   number: 1
